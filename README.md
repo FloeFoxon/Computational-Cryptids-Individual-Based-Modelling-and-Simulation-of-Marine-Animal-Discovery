@@ -1,5 +1,5 @@
 # Computational-Cryptids-Individual-Based-Modelling-and-Simulation-of-Marine-Animal-Discovery
-This repository contains Python code (Jupyter Notebook) and data corresponding to the work 'Computational cryptids: Individual-based modelling and simulation of marine animal discovery' by Floe Foxon.
+This repository contains Python code (Jupyter Notebook), data, and animation corresponding to the work 'Computational cryptids: Individual-based modelling and simulation of marine animal discovery' by Floe Foxon.
 
 ## Analyses
 
